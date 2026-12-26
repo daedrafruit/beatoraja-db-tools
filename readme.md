@@ -1,3 +1,5 @@
+\*Heavily AI Assisted
+
 |file|purpose|
 |-|-|
 |dup_search.py |uses set theory to remove songs whose charts are already located in another folder|
